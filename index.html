@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HSSE Inventory</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo-container">
+            <img src="images/logo.png" alt="Logo HSSE" class="logo">
+            <h1>HSSE Inventory</h1>
+        </div>
+        <nav>
+            <a href="#beranda">Beranda</a>
+            <a href="#tentang">Tentang</a>
+            <a href="#kategori">Kategori</a>
+            <a href="#kontak">Lapor</a>
+        </nav>
+    </header>
+
+    <section id="beranda" class="hero">
+        <div class="hero-text">
+            <h2>Manajemen Inventaris K3L & KAM</h2>
+            <p>Pantau ketersediaan Alat Pelindung Diri (APD) dan perlengkapan medis secara real-time dan akurat untuk keselamatan kerja.</p>
+        </div>
+        <div class="hero-image">
+            <img src="images/hero-img.jpg" alt="Ilustrasi Alat Safety" class="img-responsive">
+        </div>
+    </section>
+
+    <section id="tentang" class="about">
+        <h2>Tentang Sistem</h2>
+        <p>Portal web ini dibangun untuk mempermudah pencatatan, pemantauan, dan distribusi barang-barang keselamatan kerja serta perlengkapan medis di lingkungan operasional.</p>
+    </section>
+
+    <section id="kategori" class="services">
+        <h2>Kategori Inventaris</h2>
+        <div class="card-container">
+            <div class="card">
+                <h3>Perlengkapan Medis</h3>
+                <p>Kotak P3K, Obat-obatan, Tandu, Tensi Meter.</p>
+            </div>
+            <div class="card">
+                <h3>Alat Pelindung Diri (APD)</h3>
+                <p>Helm Safety, Rompi Reflektor, Sepatu Boots, Sarung Tangan.</p>
+            </div>
+            <div class="card">
+                <h3>Peralatan Darurat</h3>
+                <p>APAR, Rambu Peringatan, Spill Kit.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="kontak" class="contact">
+        <h2>Form Permintaan Barang</h2>
+        <form action="#" method="POST" class="contact-form">
+            <label for="nama">Nama Pegawai:</label>
+            <input type="text" id="nama" name="nama" required>
+
+            <label for="departemen">Departemen:</label>
+            <input type="text" id="departemen" name="departemen" required>
+
+            <label for="pesan">Pesan / Request Barang:</label>
+            <textarea id="pesan" name="pesan" rows="4" required></textarea>
+
+            <button type="submit">Kirim Laporan</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 HSSE Inventory. Sepri Tandira'pak. 231011060048.</p>
+    </footer>
+
+</body>
+</html>
